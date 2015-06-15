@@ -1,12 +1,14 @@
 Welcome to the laravel-ecommerce wiki!
 
-The Core:
+# The Core.
 * Cart.
 * Order.
 * [Product](Product).
 * Promotion.
 
-The API:
+# The API.
 * Cart.
 * Order.
 * Product.
+
+# Customization.
