@@ -5,3 +5,8 @@ The Core:
 * Order.
 * [Product](Product).
 * Promotion.
+
+The API:
+* Cart.
+* Order.
+* Product.
