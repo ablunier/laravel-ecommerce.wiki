@@ -10,4 +10,4 @@
 
 ## Images
 
-## Attributes
+## Properties
