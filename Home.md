@@ -3,10 +3,10 @@ This package is a full featured e-commerce platform written for the Laravel PHP 
 Its initial development was inspired by [Spree Commerce](https://guides.spreecommerce.com/).
 
 ## The Core.
-* Cart.
-* Order.
+* [Cart](Cart).
+* [Order](Order).
 * [Product](Product).
-* Promotion.
+* [Promotion](Promotion).
 
 ## The API.
 * Cart.
